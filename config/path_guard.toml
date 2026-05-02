@@ -1,0 +1,7 @@
+# Path Guard settings.
+[path_guard]
+separator = ":"
+dedupe = true
+warn_missing = true
+drop_missing = false
+quiet = false
