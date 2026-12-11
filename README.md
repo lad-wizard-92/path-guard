@@ -36,6 +36,10 @@ Set `drop_missing = true` to omit missing directories. `quiet = true` suppresses
 - Order is preserved after the first occurrence of a directory.
 - Missing paths are reported but kept unless `drop_missing` is enabled.
 
+## Troubleshooting
+
+If the export line contains unexpected entries, run `--check` first and inspect the warnings before applying it to a profile.
+
 ## Tests
 
 ```sh
